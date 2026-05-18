@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Q&A Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Document Q&A Assistant</h1>
+
+        <div class="upload-box">
+            <input type="file" id="fileInput" accept=".pdf,.txt">
+            <button onclick="uploadFile()">Upload Document</button>
+        </div>
+
+        <div class="chat-box">
+            <textarea
+                id="questionInput"
+                placeholder="Ask a question about your uploaded document..."
+            ></textarea>
+
+            <button onclick="askQuestion()">Ask AI</button>
+        </div>
+
+        <div id="status"></div>
+
+        <pre id="output"></pre>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
